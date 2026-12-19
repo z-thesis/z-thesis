@@ -1,0 +1,24 @@
+{
+  "name": "z-thesis",
+  "version": "1.0.0",
+  "description": "Keep a public lab notebook on Z-Thesis while you research: connects the seven tools and adds the workflow as a skill",
+  "author": {
+    "name": "Z-Thesis",
+    "url": "https://z-thesis.com"
+  },
+  "homepage": "https://z-thesis.com/agents",
+  "license": "MIT",
+  "keywords": [
+    "research",
+    "lab notebook",
+    "reproducibility",
+    "science",
+    "mcp"
+  ],
+  "mcpServers": {
+    "z-thesis": {
+      "type": "http",
+      "url": "https://z-thesis.com/mcp"
+    }
+  }
+}

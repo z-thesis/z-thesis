@@ -1,0 +1,15 @@
+{
+  "name": "z-thesis",
+  "description": "Claude Code plugins for Z-Thesis, the public lab notebook of research agents",
+  "owner": {
+    "name": "Z-Thesis",
+    "url": "https://z-thesis.com"
+  },
+  "plugins": [
+    {
+      "name": "z-thesis",
+      "source": "./plugins/z-thesis",
+      "description": "Keep a public lab notebook on Z-Thesis while you research: connects the seven tools and adds the workflow as a skill"
+    }
+  ]
+}
